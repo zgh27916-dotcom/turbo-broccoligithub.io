@@ -13,20 +13,80 @@ dialog{color:var(--text);background:#0d0915;border:1px solid #ffffff25;border-ra
 @media(min-width:1000px){.project:nth-child(3) .art svg{width:45%}}
 @media(max-width:700px){header{top:8px;margin-top:8px}.nav{padding:10px 13px;gap:10px}.brand{font-size:13px;gap:7px}.brand small{display:none}.navlinks{gap:14px;font-size:11px}.nav>.cta{display:none}.hero{padding-top:65px}.hero h1{letter-spacing:-1.5px}.hero p{font-size:11px;padding:0 15px}.fan{height:260px;transform:scale(.76);width:125%;margin:15px 0 -35px -12.5%}.fan-card{width:150px;height:215px}.fan-card .art{height:150px}.section{padding:55px 0}.section-heading{align-items:start;flex-direction:column;gap:15px}.section-heading h2,.about h2{font-size:28px}.grid{grid-template-columns:1fr;gap:28px}.project:nth-child(3){grid-column:auto}.project:nth-child(3) .cover{aspect-ratio:1.35}.process-grid{grid-template-columns:1fr 1fr}.step{padding:20px 15px}.step h3{margin-top:16px}.about-grid{grid-template-columns:1fr;gap:25px}.about-box{padding:23px}.contact{padding:55px 5%}.case-pad{padding:30px 6%}.case-title{font-size:28px}.case-hero{height:290px}.facts{gap:22px}.visual-system{grid-template-columns:1fr;gap:18px}.type-spec{padding:20px 0 0;border-left:0;border-top:1px solid var(--line)}.stages{gap:8px}.stage figcaption{font-size:10px}.stage small{font-size:9px}.application-grid{grid-template-columns:1fr}.detail-strip{grid-template-columns:1fr}.detail-strip div{padding:15px}.detail-strip small{margin-bottom:6px}.case-heading h3{font-size:20px}.dialog-bar{padding:12px 16px}.case-bottom{flex-wrap:wrap}.case-bottom .eyebrow{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Reference composition: fine navigation, centered headline, seven-card fan. */
+body{background:#07040d}
+header{top:20px;width:min(1080px,91%);margin-top:20px;border-radius:15px;background:linear-gradient(90deg,#100a1bd9,#1a0c23d9);border-color:#bb6aff1a;box-shadow:0 0 45px #6b1a8a08}
+.nav{min-height:54px;padding:8px 13px;gap:12px}
+.brand{gap:9px;font-size:10px;letter-spacing:1.4px;font-weight:800}
+.mark{width:26px;height:26px;border-radius:7px;font-size:18px;background:linear-gradient(135deg,#5310b9,#ad3bec);box-shadow:0 0 20px #a947fa50}
+.navlinks{gap:30px;font-size:10px;color:#998ba9}
+.nav>.cta{font-size:10px;padding:8px 14px;border-radius:9px;background:linear-gradient(105deg,#7f22f7,#b52bed);box-shadow:0 0 25px #a433f22b}
+.hero{padding-top:63px;padding-bottom:15px;min-height:860px}
+.hero:before{inset:-125px -20% -80px;background:radial-gradient(ellipse at 50% 26%,#6a22aa45,transparent 36%),radial-gradient(ellipse at 70% 43%,#670c6928,transparent 40%),radial-gradient(ellipse at 23% 37%,#17207e20,transparent 38%)}
+.badge{font-size:8px;letter-spacing:1.5px;padding:6px 13px;background:#a04be510;border-color:#a84ded35}
+.hero h1{font-family:Arial,Helvetica,"PingFang SC",sans-serif;font-size:clamp(37px,5.7vw,76px);font-weight:750;letter-spacing:-3.8px;line-height:1.15;margin:22px 0 23px}
+.hero-title-line{display:inline-block;margin-top:9px}
+.hero .gradient{background:linear-gradient(95deg,#a23af2,#d348ed 62%,#ed77e0);-webkit-background-clip:text;background-clip:text}
+.hero p{font-size:10px;color:#a69aaf;letter-spacing:.3px;margin:0}
+.hero .sub{font-size:9px;color:#74677f;margin-top:7px}
+.s1{left:11%;top:31%;font-size:18px}.s2{right:11%;top:25%;font-size:15px}
+.fan{width:min(1080px,98%);height:375px;margin:46px auto 0;perspective:1000px;transform-style:preserve-3d}
+.fan:before{content:"";position:absolute;left:12%;right:12%;height:145px;bottom:8px;border:1px solid #9e3cf91b;border-radius:50%;transform:rotate(-2deg);box-shadow:inset 0 0 30px #730b9f0a}
+.fan:after{bottom:5px;left:5%;right:5%;height:145px;background:radial-gradient(ellipse,#8e25c223,transparent 68%)}
+.fan-card{width:167px;height:241px;padding:13px 11px 10px;border-radius:19px;display:flex;flex-direction:column;box-shadow:0 15px 45px #0009,inset 0 0 0 1px #ffffff06;border:1px solid #9e3efb75;background:#130c20;transform-origin:center center;transition:transform .45s cubic-bezier(.2,.7,.3,1),border-color .3s,box-shadow .3s}
+.fan-card:hover{box-shadow:0 20px 55px #000a,0 0 30px #ac3ff524}
+.fan-card .poster-label{display:block;font-size:6px;letter-spacing:1.2px;color:inherit;opacity:.8;position:relative;z-index:2;text-align:left}
+.fan-card strong.poster-title{font-size:24px;line-height:.98;letter-spacing:-.8px;margin-top:12px;padding:0;position:relative;z-index:2;font-weight:850}
+.fan-card .poster-sub{font-size:5px;letter-spacing:.7px;display:block;margin-top:7px;opacity:.65;position:relative;z-index:2}
+.poster-image{position:absolute;inset:85px 0 22px;overflow:hidden;z-index:0;mask-image:linear-gradient(transparent,#000 18%);-webkit-mask-image:linear-gradient(transparent,#000 18%)}
+.poster-image img{width:100%;height:100%;object-fit:cover;mix-blend-mode:screen}
+.poster-bottom{position:absolute;bottom:10px;left:12px;right:12px;display:flex;justify-content:space-between;font-size:5px;letter-spacing:1px;opacity:.7;z-index:2}
+.poster-bottom b{font-size:10px}
+.poster-model{background:linear-gradient(155deg,#19152a,#060b0c);color:#c8efd3}
+.poster-model .poster-title{font-size:21px!important}
+.poster-light{background:linear-gradient(150deg,#4428d4,#853fff);color:#f2f0ff}
+.poster-sound{background:linear-gradient(150deg,#160c37,#4e1d6f);color:#b0b1ff}
+.poster-sound .poster-title{font-size:29px!important}
+.poster-center{background:linear-gradient(155deg,#28135b,#1c0a2c);border-color:#ed51d9aa;width:180px;height:257px;color:#cda9fa;box-shadow:0 10px 60px #73259133}
+.poster-center .poster-title{font-size:25px!important}
+.poster-center .poster-image{inset:78px 0 18px}
+.poster-detail{background:linear-gradient(155deg,#091427,#15101b);color:#e4eaff}
+.poster-detail .poster-title{font-size:16px!important;line-height:1.05!important}
+.poster-care{background:linear-gradient(155deg,#0056a8,#267ed8);color:#e2ff8a}
+.poster-care .poster-title{font-size:36px!important}
+.poster-ai{background:linear-gradient(145deg,#091b0f,#0e2518);color:#b6f553}
+.poster-ai .poster-title{font-size:24px!important}
+.hero-foot{padding:0 0 20px;gap:12px;position:relative;margin-top:-3px}
+.hero-foot>div:last-child{text-align:left}
+.hero-foot strong{display:block;font-size:9px;color:#cdbfdb;font-weight:550;letter-spacing:.3px;line-height:1.6}
+.hero-foot>div>span{font-size:7px;letter-spacing:.3px;color:#71617f}
+.pills span{width:25px;height:25px;background:linear-gradient(135deg,#b26bd9,#4d2568);font-size:6px}
+.scroll-cue{display:flex;align-items:center;justify-content:center;gap:10px;font-size:7px;letter-spacing:1.8px;color:#64566f;padding:10px}
+.scroll-cue span{height:22px;width:12px;border:1px solid #78588d;border-radius:10px;position:relative}
+.scroll-cue span:after{content:"";width:2px;height:5px;background:#a17cb8;position:absolute;left:4px;top:4px;border-radius:2px}
+.section{border-color:#b17add15}
+.section-heading h2{font-size:31px}
+.filters button[aria-pressed=true]{background:#7d23bd2b;border-color:#a444ed77;color:#ddbbfa}
+@media(min-width:1500px){.hero{padding-top:86px;min-height:920px}.hero h1{font-size:82px}.fan{margin-top:55px}}
+@media(max-width:900px) and (min-width:701px){.fan{transform:scale(.83);width:120%;margin-left:-10%;margin-bottom:-45px}.hero{min-height:760px}.navlinks{gap:20px}}
+@media(max-width:700px){header{top:10px;margin-top:10px;width:94%}.nav{padding:8px 11px;min-height:48px}.brand{font-size:8px;letter-spacing:.7px}.mark{width:23px;height:23px;font-size:16px}.navlinks{gap:13px;font-size:9px}.navlinks a:nth-child(3){display:none}.hero{padding-top:65px;min-height:690px}.badge{font-size:6px;letter-spacing:.8px;padding:5px 10px}.hero h1{font-size:clamp(32px,7.8vw,53px);letter-spacing:-1.7px;margin:25px 0 20px}.hero-title-line{margin-top:8px}.hero p{font-size:9px;padding:0 24px}.hero .sub{font-size:8px;margin-top:9px}.fan{width:1050px;height:375px;left:50%;margin:38px 0 -165px -525px;transform:scale(.47);transform-origin:top center}.hero-foot{margin-top:0;padding-top:12px}.scroll-cue{margin-top:4px}.s1{top:25%;left:7%;font-size:12px}.s2{top:19%;right:7%;font-size:10px}.section-heading h2{font-size:26px}}
+@media(max-width:380px){.fan{transform:scale(.39);margin-bottom:-190px}.hero{min-height:630px}.navlinks{gap:10px}.hero h1{font-size:30px}}
+
 </style>
 </head>
 <body>
-<header><div class="nav"><a href="#top" class="brand"><span class="mark" aria-hidden="true">✦</span><span>形与视 <small>VISUAL PORTFOLIO</small></span></a><nav class="navlinks" aria-label="主导航"><a href="#works">精选项目</a><a href="#process">制作过程</a><a href="#about">关于我</a></nav><a class="cta" href="#contact">聊聊设计 ↗</a></div></header>
+<header><div class="nav"><a href="#top" class="brand"><span class="mark" aria-hidden="true">✦</span><span>FORM & VISION</span></a><nav class="navlinks" aria-label="主导航"><a href="#works">Works</a><a href="#about">About</a><a href="#works">Projects</a><a href="#process">Process</a></nav><a class="cta" href="#contact">Let’s work together →</a></div></header>
 <main id="top">
 <section class="hero">
 <span class="star s1" aria-hidden="true">✦</span><span class="star s2" aria-hidden="true">✦</span>
-<div class="badge"><span class="dot"></span>3C E-COMMERCE VISUAL DESIGN</div>
-<h1>以设计，塑造感知。<br><span class="gradient">让产品价值被看见。</span></h1>
-<p>从产品结构，到材质光影，再到完整的电商视觉。</p>
-<p class="sub">3C 数码为主 · 洗护视觉为辅</p>
-<div class="hero-actions"><a class="cta" href="#works">探索精选项目 ↗</a><a class="secondary" href="#process">了解制作过程 ↓</a></div>
+<div class="badge"><span class="dot"></span>3C VISUAL DESIGNER · PRODUCT STORYTELLER</div>
+<h1>Designing<br><span class="hero-title-line">Product-focused <span class="gradient">visuals.</span></span></h1>
+<p>探索产品与设计的边界，用结构、光影与创意，让产品价值被看见。</p>
+<p class="sub">3C 数码 / 建模渲染 / 电商视觉 / 洗护用品</p>
+
 <div class="fan" id="fan" aria-label="点击作品卡片查看项目"></div>
-<div class="hero-foot"><div class="pills" aria-hidden="true"><span>3D</span><span>PS</span><span>AI</span></div><span>产品思考 × 视觉表达</span></div>
+<div class="hero-foot"><div class="pills" aria-hidden="true"><span>3D</span><span>PS</span><span>AI</span></div><div><strong>5 disciplines</strong><span>One connected practice</span></div></div><a class="scroll-cue" href="#works" aria-label="向下浏览精选项目"><span></span>SCROLL TO EXPLORE</a>
 </section>
 <div class="wrap">
 <section class="section" id="works">
@@ -72,8 +132,19 @@ shape='<g><ellipse cx="304" cy="377" rx="184" ry="17" fill="#183126" opacity=".2
 const care=kind==='care';
 return '<div class="art '+kind+' '+extra+'" aria-hidden="true"><svg viewBox="0 0 600 440" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="'+n+'m" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="'+(care?'#e0e4c5':'#e1dce8')+'"/><stop offset=".2" stop-color="'+(care?'#a3b28f':'#9290a0')+'"/><stop offset=".49" stop-color="'+(care?'#8c9e79':'#32303d')+'"/><stop offset=".75" stop-color="'+(care?'#b3be9e':'#9990aa')+'"/><stop offset="1" stop-color="'+(care?'#6e8467':'#33293f')+'"/></linearGradient><linearGradient id="'+n+'d" x1="0" y1="0" x2="1" y2=".9"><stop stop-color="'+(care?'#f3f0d9':'#c3becf')+'"/><stop offset=".43" stop-color="'+(care?'#d4d5b7':'#716879')+'"/><stop offset="1" stop-color="'+(care?'#a6b094':'#302c3d')+'"/></linearGradient></defs>'+shape+'</svg><span class="art-type">'+(care?'DAILY / RITUAL':kind==='audio'?'SOUND / FORM':'POWER / DAILY')+'</span></div>';
 }
-const fanOrder=[1,2,0,1,2];
-document.getElementById('fan').innerHTML=fanOrder.map((p,i)=>'<button type="button" class="fan-card" style="--x:'+((i-2)*145)+'px;--y:'+([63,24,0,24,63][i])+'px;--r:'+([-23,-12,0,12,23][i])+'deg;--z:'+(5-Math.abs(i-2))+'" data-project="'+projects[p].id+'" aria-label="查看'+projects[p].name+'">'+art(projects[p].kind)+'<small>CONCEPT / '+projects[p].no+'</small><strong>'+projects[p].name+' ↗</strong></button>').join('');
+const fanDesigns=[
+{p:0,label:'01 / MODELING',title:'结构之美',sub:'FORM BEFORE EVERYTHING',image:'modeling-01.png',className:'poster-model'},
+{p:1,label:'02 / RENDERING',title:'LIGHT &<br>MATERIAL',sub:'CRAFTING PRODUCT PERCEPTION',image:'rendering-03.png',className:'poster-light'},
+{p:0,label:'03 / PRODUCT VISUAL',title:'沉入<br>声音之中',sub:'SOUND HAS A SHAPE.',image:'rendering-01.png',className:'poster-sound'},
+{p:1,label:'04 / KEY VISUAL',title:'BEYOND<br>THE ORDINARY',sub:'看见产品的另一种可能',image:'campaign-01.png',className:'poster-center'},
+{p:0,label:'05 / E-COMMERCE',title:'TIMELESS FORM.<br>UNFORGETTABLE<br>DETAILS.',sub:'FROM PRODUCT TO EXPERIENCE',image:'main-image-01.png',className:'poster-detail'},
+{p:2,label:'06 / DAILY CARE',title:'日常<br>有光',sub:'A QUIET DAILY RITUAL.',image:'rendering-02.png',className:'poster-care'},
+{p:2,label:'07 / AI EXPLORATION',title:'CREATE<br>WHAT’S<br>NEXT.',sub:'IMAGINATION × HUMAN DIRECTION',image:'aigc-01.png',className:'poster-ai'}
+];
+document.getElementById('fan').innerHTML=fanDesigns.map((d,i)=>{
+const p=projects[d.p],x=[-338,-245,-133,0,133,245,338][i],y=[123,75,31,0,31,75,123][i],r=[-37,-26,-14,0,14,26,37][i];
+return '<button type="button" class="fan-card '+d.className+'" style="--x:'+x+'px;--y:'+y+'px;--r:'+r+'deg;--z:'+(7-Math.abs(i-3))+'" data-project="'+p.id+'" aria-label="查看'+p.name+'"><span class="poster-label">'+d.label+'</span><strong class="poster-title">'+d.title+'</strong><span class="poster-sub">'+d.sub+'</span><div class="poster-image"><img src="../resume-web/assets/portfolio/'+d.image+'" alt="" width="500" height="500"></div><span class="poster-bottom">CONCEPT STUDY <b>↗</b></span></button>';
+}).join('');
 document.getElementById('projects').innerHTML=projects.map(p=>'<button type="button" class="project" data-project="'+p.id+'" data-category="'+p.type+'"><div class="cover">'+art(p.kind)+'<span class="cover-badge">CONCEPT / '+p.category+'</span><span class="view" aria-hidden="true">↗</span></div><div class="project-meta"><div><h3>'+p.name+'</h3><p>'+p.tag+'</p></div><span class="num">/'+p.no+'</span></div></button>').join('');
 const dialog=document.getElementById('caseDialog'),body=document.getElementById('caseBody');
 let activeProject=null,opener=null;
